@@ -1,8 +1,5 @@
 {
   "lessons": [
-    "AUTO ANIMATION: 'textbook_open(fact)' bot ne preset banaya aur test pass kiya",
-    "AUTO ANIMATION: 'textbook_search(journey)' bot ne preset banaya aur test pass kiya",
-    "AUTO ANIMATION: 'map_zoom_path(draw)' bot ne preset banaya aur test pass kiya",
     "AUTO ANIMATION: 'locker_open_zoom(big)' bot ne preset banaya aur test pass kiya",
     "AUTO ANIMATION: 'cryptic_text_glitch(fact)' bot ne preset banaya aur test pass kiya",
     "AUTO ANIMATION: 'airplane_route_trace(journey)' bot ne preset banaya aur test pass kiya",
@@ -59,7 +56,10 @@
     "DESIGN: Increase text label size by 15% on the quiet classroom note scene and the library waiting scene for better readability against wooden backgrounds.",
     "Add a soft locker‑door creak and metal clang sound when the locker opens and note falls, giving tactile audio cue for silent viewers.",
     "Show a split‑screen with the runner on the left and a live map‑zoom tracking his route on the right, synced to narration, to visualize the journey clearly.",
-    "DESIGN: Apply a warm sepia color grading to the music room scene to emphasize the cozy and welcoming atmosphere."
+    "DESIGN: Apply a warm sepia color grading to the music room scene to emphasize the cozy and welcoming atmosphere.",
+    "Add a subtle vignette overlay during the runner chase to keep visual focus on the character and map animation.",
+    "Insert a small on‑screen countdown timer (e.g., “02:15”) during the waiting scene to heighten tension for silent viewers.",
+    "DESIGN: Apply a warm sepia color grading to the locker and note-reading scenes to enhance emotional warmth and contrast against the floor."
   ],
   "design_queue": [
     {
@@ -109,6 +109,10 @@
     {
       "name": "folded_music_note",
       "how": "A neat rectangular paper folded in half with a delicate treble clef sketch drawn on the front flap."
+    },
+    {
+      "name": "folded_parchment_note",
+      "how": "A small rectangular paper with a folded triangular top corner and fine handwritten script lines across the center."
     }
   ],
   "animation_queue": [
@@ -151,25 +155,29 @@
     {
       "name": "note_unfold_reveal",
       "how": "The folded paper icon scales up from the center while its top flap flips open smoothly to reveal the handwritten text underneath."
+    },
+    {
+      "name": "note_unfold_bloom",
+      "how": "The note icon expands smoothly from center screen while tilting slightly upward as the handwriting lines fade in."
     }
   ],
   "last_design_plan": {
     "design_fixes": [
-      "Apply a warm sepia color grading to the music room scene to emphasize the cozy and welcoming atmosphere."
+      "Apply a warm sepia color grading to the locker and note-reading scenes to enhance emotional warmth and contrast against the floor."
     ],
     "new_icons": [
       {
-        "name": "folded_music_note",
-        "how": "A neat rectangular paper folded in half with a delicate treble clef sketch drawn on the front flap."
+        "name": "folded_parchment_note",
+        "how": "A small rectangular paper with a folded triangular top corner and fine handwritten script lines across the center."
       }
     ],
     "new_animations": [
       {
-        "name": "note_unfold_reveal",
-        "how": "The folded paper icon smoothly rotates 90 degrees and opens outward from the center to reveal the handwritten invitation text."
+        "name": "note_unfold_bloom",
+        "how": "The note icon expands smoothly from center screen while tilting slightly upward as the handwriting lines fade in."
       }
     ],
-    "topic": "Unexpected partnership in class",
+    "topic": "Secret messages among shelves",
     "checked_at": "2026-12-27"
   },
   "built_animations": [
