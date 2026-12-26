@@ -269,5 +269,19 @@
     "scheduled_job_id": "shorts-2026-12-26",
     "target_date": "2026-12-26",
     "generation_id": "06c829d4af82cbafa0376e1918c50ab423ec1dda1e936f730f952437228a9f0c"
+  },
+  {
+    "title": "A Classroom Note That Changed Everything",
+    "slug": "a-classroom-note-that-changed-everything-20261226-190329",
+    "posted": {
+      "youtube_status": "confirmed",
+      "youtube": "lhrKJPYiRzU",
+      "youtube_url": "https://www.youtube.com/watch?v=lhrKJPYiRzU"
+    },
+    "gave_up": [],
+    "uploaded_at": "2026-12-26 19:08:32",
+    "scheduled_job_id": "shorts-2026-12-27",
+    "target_date": "2026-12-27",
+    "generation_id": "fa7ada60f9caa52924be30d876d53a38a264155caec73851f1cfa8cd9032a925"
   }
 ]

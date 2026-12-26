@@ -1,11 +1,5 @@
 {
   "lessons": [
-    "AUTO ANIMATION: 'treasure_island_hop(fact)' bot ne preset banaya aur test pass kiya",
-    "AUTO ANIMATION: 'key_pulse_animation(fact)' bot ne preset banaya aur test pass kiya",
-    "AUTO ANIMATION: 'data_packet_move(journey)' bot ne preset banaya aur test pass kiya",
-    "AUTO ANIMATION: 'secret_packet_flow(journey)' bot ne preset banaya aur test pass kiya",
-    "AUTO ANIMATION: 'note_unfold(fact)' bot ne preset banaya aur test pass kiya",
-    "AUTO ANIMATION: 'locker_note_reveal(fact)' bot ne preset banaya aur test pass kiya",
     "AUTO ANIMATION: 'textbook_open(fact)' bot ne preset banaya aur test pass kiya",
     "AUTO ANIMATION: 'textbook_search(journey)' bot ne preset banaya aur test pass kiya",
     "AUTO ANIMATION: 'map_zoom_path(draw)' bot ne preset banaya aur test pass kiya",
@@ -59,7 +53,13 @@
     "DESIGN: Increase text label size by 15 percent on the locker scene to improve legibility against the metallic background.",
     "Apply scene‑specific color grading—cool blue for the jog, warm sepia when the note is read, soft green for the library aisle—to cue emotional shifts and add visual variety.",
     "Overlay a brief on‑screen caption (e.g., “The Countdown”) during the four‑o’clock waiting scene to reinforce the narrative for silent viewers.",
-    "DESIGN: Increase text label size by 15 percent on the quiet corner note-reading scene to improve legibility against the wooden background."
+    "DESIGN: Increase text label size by 15 percent on the quiet corner note-reading scene to improve legibility against the wooden background.",
+    "Start with a 3‑second curiosity hook voiceover (“What secret does the note hold?”) to capture viewers instantly.",
+    "Add a synchronized paper‑rustle sound effect when the note drops onto the textbook for tactile immersion.",
+    "DESIGN: Increase text label size by 15% on the quiet classroom note scene and the library waiting scene for better readability against wooden backgrounds.",
+    "Add a soft locker‑door creak and metal clang sound when the locker opens and note falls, giving tactile audio cue for silent viewers.",
+    "Show a split‑screen with the runner on the left and a live map‑zoom tracking his route on the right, synced to narration, to visualize the journey clearly.",
+    "DESIGN: Apply a warm sepia color grading to the music room scene to emphasize the cozy and welcoming atmosphere."
   ],
   "design_queue": [
     {
@@ -101,6 +101,14 @@
     {
       "name": "rotary_pay_phone",
       "how": "Wall-mounted vintage metal box with a round dial circle, central push buttons, and a hooked black handset on the side."
+    },
+    {
+      "name": "mystery_note",
+      "how": "draw a folded paper shape with a small question-mark badge on the front, using simple white outline and subtle shadow."
+    },
+    {
+      "name": "folded_music_note",
+      "how": "A neat rectangular paper folded in half with a delicate treble clef sketch drawn on the front flap."
     }
   ],
   "animation_queue": [
@@ -147,22 +155,22 @@
   ],
   "last_design_plan": {
     "design_fixes": [
-      "Increase text label size by 15 percent on the quiet corner note-reading scene to improve legibility against the wooden background."
+      "Apply a warm sepia color grading to the music room scene to emphasize the cozy and welcoming atmosphere."
     ],
     "new_icons": [
       {
-        "name": "folded_note",
-        "how": "Triangular folded paper shape with a visible crease line across the center and a soft drop shadow."
+        "name": "folded_music_note",
+        "how": "A neat rectangular paper folded in half with a delicate treble clef sketch drawn on the front flap."
       }
     ],
     "new_animations": [
       {
         "name": "note_unfold_reveal",
-        "how": "The folded paper icon scales up from the center while its top flap flips open smoothly to reveal the handwritten text underneath."
+        "how": "The folded paper icon smoothly rotates 90 degrees and opens outward from the center to reveal the handwritten invitation text."
       }
     ],
-    "topic": "graduation goodbye",
-    "checked_at": "2026-12-26"
+    "topic": "Unexpected partnership in class",
+    "checked_at": "2026-12-27"
   },
   "built_animations": [
     "airplane_route_trace(journey)",

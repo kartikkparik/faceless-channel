@@ -1,7 +1,68 @@
 {
   "current": null,
   "used": [],
-  "current_story": null,
+  "current_story": {
+    "title": "Echoes of the Hallway",
+    "concept": "A shy boy and an artistic girl discover each other's hidden feelings through a series of notes, shared textbooks, and fleeting moments across school spaces, culminating in a heartfelt confession.",
+    "theme": "romance",
+    "characters": [
+      "boy",
+      "girl"
+    ],
+    "mode": "romance",
+    "parts_total": 5,
+    "parts": [
+      {
+        "part": 1,
+        "title": "The Forgotten Locker",
+        "summary": "boy opens his locker and finds a stray note about a poem. He glances at the school door, wonders who left it, and catches a glimpse of girl reading nearby. The mystery note pulls him toward the back of the hallway.",
+        "topic": "A mystery note sparks curiosity"
+      },
+      {
+        "part": 2,
+        "title": "Shared Textbook",
+        "summary": "In class, the teacher pairs boy and girl with the same textbook. While turning pages, girl doodles a tiny heart in the margin. boy laughs, they exchange a quick smile, and the textbook becomes their secret bridge.",
+        "topic": "Unexpected partnership in class"
+      },
+      {
+        "part": 3,
+        "title": "Library Whisper",
+        "summary": "girl slips a handwritten clue inside a library book about her favorite painting. boy discovers the note while browsing, follows the hint to a quiet corner, and they exchange a shy smile over the open book.",
+        "topic": "Secret messages among shelves"
+      },
+      {
+        "part": 4,
+        "title": "Corridor Twist",
+        "summary": "During a school fair, boy bumps into girl near the main door, sending a stack of tally sheets scattering. They scramble to pick them up, share a laugh, and end with a brief hug as the twist of the moment turns sweet.",
+        "topic": "A clumsy encounter turns sweet"
+      },
+      {
+        "part": 5,
+        "title": "Farewell on the Street",
+        "summary": "On the final day, boy waits on the street outside the school as the sky turns black. He hands girl a final note while the city lights of hana_city glow behind them. They hug, promise to meet again, and walk away as the scene fades to hana_end.",
+        "topic": "A hopeful goodbye"
+      }
+    ],
+    "story_id": "Echoes of the Hallway",
+    "part_number": 3,
+    "created_at": "2026-12-26T19:03:12.309881+00:00",
+    "used_scene_sequences": [
+      [
+        "class",
+        "textbook",
+        "street",
+        "library",
+        "laugh"
+      ],
+      [
+        "locker",
+        "door",
+        "street",
+        "door",
+        "laugh"
+      ]
+    ]
+  },
   "used_concepts": [
     {
       "story_id": "Whispers Between the Lockers",
@@ -78,6 +139,25 @@
         "girl"
       ],
       "used_at": "2026-12-23T19:17:33.181135+00:00"
+    },
+    {
+      "story_id": "Echoes of the Hallway",
+      "concept": "A shy boy and an artistic girl discover each other's hidden feelings through a series of notes, shared textbooks, and fleeting moments across school spaces, culminating in a heartfelt confession.",
+      "title": "Echoes of the Hallway",
+      "topic": "A shy boy and an artistic girl discover each other's hidden feelings through a series of notes, shared textbooks, and fleeting moments across school spaces, culminating in a heartfelt confession.",
+      "topics": [
+        "A mystery note sparks curiosity",
+        "Unexpected partnership in class",
+        "Secret messages among shelves",
+        "A clumsy encounter turns sweet",
+        "A hopeful goodbye"
+      ],
+      "theme": "romance",
+      "characters": [
+        "boy",
+        "girl"
+      ],
+      "used_at": "2026-12-26T19:03:12.309881+00:00"
     }
   ]
 }
