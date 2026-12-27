@@ -1,9 +1,11 @@
 {
   "last_learn_day": "2026-12-26",
-  "last_upload_day": "2026-12-27",
-  "last_upload_slug": "a-classroom-note-that-changed-everything-20261226-190329",
-  "fail_day": "",
-  "fail_platforms": [],
+  "last_upload_day": "2026-12-28",
+  "last_upload_slug": "unexpected-classroom-note-leads-to-a-sweet-meet-20261226-192927",
+  "fail_day": "2026-12-28",
+  "fail_platforms": [
+    "instagram"
+  ],
   "retry_day": "2026-12-27",
   "retry_attempts": 0
 }
