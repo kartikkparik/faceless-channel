@@ -1,25 +1,5 @@
 {
   "lessons": [
-    "AUTO ANIMATION: 'locker_open_zoom(big)' bot ne preset banaya aur test pass kiya",
-    "AUTO ANIMATION: 'cryptic_text_glitch(fact)' bot ne preset banaya aur test pass kiya",
-    "AUTO ANIMATION: 'airplane_route_trace(journey)' bot ne preset banaya aur test pass kiya",
-    "AUTO ANIMATION: 'room_shift(big)' bot ne preset banaya aur test pass kiya",
-    "AUTO ANIMATION: 'number_counter_animation(fact)' bot ne preset banaya aur test pass kiya",
-    "AUTO ANIMATION: 'confetti_burst(end)' bot ne preset banaya aur test pass kiya",
-    "AUTO ANIMATION: 'milestone_highlight(year)' bot ne preset banaya aur test pass kiya",
-    "AUTO ANIMATION: 'note_typing_reveal(quote)' bot ne preset banaya aur test pass kiya",
-    "AUTO ANIMATION: 'shelf_wait_pulse(fact)' bot ne preset banaya aur test pass kiya",
-    "AUTO ANIMATION: 'walk_path_reveal(draw)' bot ne preset banaya aur test pass kiya",
-    "AUTO ANIMATION: 'street_run_pan(fact)' bot ne preset banaya aur test pass kiya",
-    "AUTO ANIMATION: 'quill_write(draw)' bot ne preset banaya aur test pass kiya",
-    "AUTO ANIMATION: 'tape_peel_reveal(draw)' bot ne preset banaya aur test pass kiya",
-    "AUTO ANIMATION: 'sticky_note_reveal(fact)' bot ne preset banaya aur test pass kiya",
-    "AUTO ANIMATION: 'step_pulse_animation(fact)' bot ne preset banaya aur test pass kiya",
-    "AUTO ANIMATION: 'light_leak_transition(fact)' bot ne preset banaya aur test pass kiya",
-    "AUTO ANIMATION: 'era_fade_transition(map)' bot ne preset banaya aur test pass kiya",
-    "AUTO ANIMATION: 'flow_line_pulse(fact)' bot ne preset banaya aur test pass kiya",
-    "AUTO ANIMATION: 'flow_line_travel(journey)' bot ne preset banaya aur test pass kiya",
-    "AUTO ANIMATION: 'outage_wave(map)' bot ne preset banaya aur test pass kiya",
     "AUTO ANIMATION: 'route_payment_pulse(journey)' bot ne preset banaya aur test pass kiya",
     "AUTO ANIMATION: 'harbour_ripple_pulse(fact)' bot ne preset banaya aur test pass kiya",
     "AUTO ANIMATION: 'gulf_coast_route_trace(draw)' bot ne preset banaya aur test pass kiya",
@@ -59,7 +39,27 @@
     "DESIGN: Apply a warm sepia color grading to the music room scene to emphasize the cozy and welcoming atmosphere.",
     "Add a subtle vignette overlay during the runner chase to keep visual focus on the character and map animation.",
     "Insert a small on‑screen countdown timer (e.g., “02:15”) during the waiting scene to heighten tension for silent viewers.",
-    "DESIGN: Apply a warm sepia color grading to the locker and note-reading scenes to enhance emotional warmth and contrast against the floor."
+    "DESIGN: Apply a warm sepia color grading to the locker and note-reading scenes to enhance emotional warmth and contrast against the floor.",
+    "AUTO ICON: 'acoustic_guitar' bot ne banaya aur test pass kiya",
+    "AUTO ICON: 'folded_music_note' bot ne banaya aur test pass kiya",
+    "AUTO ICON: 'folded_parchment_note' bot ne banaya aur test pass kiya",
+    "AUTO ICON: 'library_book' bot ne banaya aur test pass kiya",
+    "AUTO ICON: 'music_room_window' bot ne banaya aur test pass kiya",
+    "AUTO ICON: 'mystery_note' bot ne banaya aur test pass kiya",
+    "AUTO ICON: 'rotary_pay_phone' bot ne banaya aur test pass kiya",
+    "AUTO ICON: 'sticky_note_icon' bot ne banaya aur test pass kiya",
+    "AUTO ICON: 'vanished_silhouette' bot ne banaya aur test pass kiya",
+    "AUTO ANIMATION: 'note_slide(journey)' bot ne preset banaya aur test pass kiya",
+    "AUTO ANIMATION: 'path_trace(draw)' bot ne preset banaya aur test pass kiya",
+    "AUTO ANIMATION: 'pin_fade_in(map)' bot ne preset banaya aur test pass kiya",
+    "AUTO ANIMATION: 'guitar_strum_pulse(fact)' bot ne preset banaya aur test pass kiya",
+    "AUTO ANIMATION: 'sunrise_light_leak_transition(big)' bot ne preset banaya aur test pass kiya",
+    "AUTO ANIMATION: 'paper_flutter_fall(fact)' bot ne preset banaya aur test pass kiya",
+    "AUTO ANIMATION: 'book_swap_fade(fact)' bot ne preset banaya aur test pass kiya",
+    "AUTO ANIMATION: 'paper_flutter_animation(fact)' bot ne preset banaya aur test pass kiya",
+    "AUTO ANIMATION: 'phone_cord_stretch(fact)' bot ne preset banaya aur test pass kiya",
+    "AUTO ANIMATION: 'note_unfold_reveal(fact)' bot ne preset banaya aur test pass kiya",
+    "AUTO ANIMATION: 'note_unfold_bloom(fact)' bot ne preset banaya aur test pass kiya"
   ],
   "design_queue": [
     {
@@ -75,92 +75,11 @@
       "how": "Simple stick figure with a dot eye, smiling mouth, one hand raised in cheer, drawn in solid line style."
     },
     {
-      "name": "vanished_silhouette",
-      "how": "Draw a simple dark silhouette of a person with fading edges to suggest disappearance."
-    },
-    {
-      "name": "sticky_note_icon",
-      "how": "Draw a yellow rectangle with a folded top‑right corner, thin white border, and two short black lines to suggest handwritten text."
-    },
-    {
-      "name": "acoustic_guitar",
-      "how": "Make a detailed wooden body with a round sound hole, thin neck, headstock with tuning pegs, and six fine strings stretched across."
-    },
-    {
-      "name": "music_room_window",
-      "how": "Large arched window frame with horizontal wooden panes, sheer curtains parted on sides, and soft daylight filtering inward."
-    },
-    {
       "name": "folded_note",
       "how": "Create a thin rectangle with a central crease line, slightly curled corners, and a faint blue ink hint on the visible edge."
-    },
-    {
-      "name": "library_book",
-      "how": "Draw a thin rectangular book with a visible spine, two subtle page lines, and a small red bookmark tab on the top edge."
-    },
-    {
-      "name": "rotary_pay_phone",
-      "how": "Wall-mounted vintage metal box with a round dial circle, central push buttons, and a hooked black handset on the side."
-    },
-    {
-      "name": "mystery_note",
-      "how": "draw a folded paper shape with a small question-mark badge on the front, using simple white outline and subtle shadow."
-    },
-    {
-      "name": "folded_music_note",
-      "how": "A neat rectangular paper folded in half with a delicate treble clef sketch drawn on the front flap."
-    },
-    {
-      "name": "folded_parchment_note",
-      "how": "A small rectangular paper with a folded triangular top corner and fine handwritten script lines across the center."
     }
   ],
-  "animation_queue": [
-    {
-      "name": "note_slide",
-      "how": "A folded note icon glides smoothly across the screen from left to right, leaving a faint trailing motion blur."
-    },
-    {
-      "name": "path_trace",
-      "how": "Dotted orange line draws smoothly across the classroom layout map from the locker icon to the desk, synced to narration."
-    },
-    {
-      "name": "pin_fade_in",
-      "how": "Map pin scales from 0 to 1 with a quick bounce while a ding SFX plays, then fades into the corner of the library map within the first 2 seconds."
-    },
-    {
-      "name": "guitar_strum_pulse",
-      "how": "Animate subtle vibration waves radiating outward from the guitar strings while the body gently tilts up and down on beat."
-    },
-    {
-      "name": "sunrise_light_leak_transition",
-      "how": "Overlay a soft golden light‑leak that fades in as the note is read, timed with the narration."
-    },
-    {
-      "name": "paper_flutter_fall",
-      "how": "Animate the folded_note rotating gently and drifting down over 0.6 s, easing out as it lands on the floor."
-    },
-    {
-      "name": "book_swap_fade",
-      "how": "When the note is read, animate two library_book icons moving toward each other, overlapping, then fading into a single combined book icon."
-    },
-    {
-      "name": "paper_flutter_animation",
-      "how": "A gentle fluttering motion of the folded note as it falls from the locker, lasting 0.8 seconds before landing."
-    },
-    {
-      "name": "phone_cord_stretch",
-      "how": "Coiled wire stretches elastically as the character pulls the handset toward them during the street call scene."
-    },
-    {
-      "name": "note_unfold_reveal",
-      "how": "The folded paper icon scales up from the center while its top flap flips open smoothly to reveal the handwritten text underneath."
-    },
-    {
-      "name": "note_unfold_bloom",
-      "how": "The note icon expands smoothly from center screen while tilting slightly upward as the handwriting lines fade in."
-    }
-  ],
+  "animation_queue": [],
   "last_design_plan": {
     "design_fixes": [
       "Apply a warm sepia color grading to the locker and note-reading scenes to enhance emotional warmth and contrast against the floor."
@@ -183,12 +102,14 @@
   "built_animations": [
     "airplane_route_trace(journey)",
     "alice_bob_key_exchange(big)",
+    "book_swap_fade(fact)",
     "confetti_burst(end)",
     "cryptic_text_glitch(fact)",
     "data_packet_move(journey)",
     "era_fade_transition(map)",
     "flow_line_pulse(fact)",
     "flow_line_travel(journey)",
+    "guitar_strum_pulse(fact)",
     "gulf_coast_route_trace(draw)",
     "harbour_ripple_pulse(fact)",
     "investigator_markers(fact)",
@@ -200,10 +121,18 @@
     "map_zoom_path(draw)",
     "milestone_highlight(year)",
     "milk_flow_line(draw)",
+    "note_slide(journey)",
     "note_typing_reveal(quote)",
     "note_unfold(fact)",
+    "note_unfold_bloom(fact)",
+    "note_unfold_reveal(fact)",
     "number_counter_animation(fact)",
     "outage_wave(map)",
+    "paper_flutter_animation(fact)",
+    "paper_flutter_fall(fact)",
+    "path_trace(draw)",
+    "phone_cord_stretch(fact)",
+    "pin_fade_in(map)",
     "price_drop_scale(big)",
     "quill_write(draw)",
     "rail_route_animation(journey)",
@@ -217,6 +146,7 @@
     "step_pulse_animation(fact)",
     "sticky_note_reveal(fact)",
     "street_run_pan(fact)",
+    "sunrise_light_leak_transition(big)",
     "tape_peel_reveal(draw)",
     "textbook_open(fact)",
     "textbook_search(journey)",
@@ -226,6 +156,7 @@
     "zoom_in_route(draw)"
   ],
   "built_icons": [
+    "acoustic_guitar",
     "airplane_silhouette",
     "ancient_book",
     "ancient_key",
@@ -240,21 +171,29 @@
     "dancing_note",
     "data_center",
     "falling_price_tag",
+    "folded_music_note",
     "folded_note",
+    "folded_parchment_note",
     "footprint_icon",
     "grimoire_key",
     "hidden_room",
     "investment_arrow",
+    "library_book",
     "library_clock",
     "library_clock_face",
     "light_leak",
     "morocco_flag_pin",
+    "music_room_window",
+    "mystery_note",
     "quill_pen",
+    "rotary_pay_phone",
     "running_shoes",
     "school_shelf",
     "sticky_note",
+    "sticky_note_icon",
     "tape_strip",
     "unfolded_note",
+    "vanished_silhouette",
     "vintage_cargo_ship"
   ],
   "analyzed_ids": [
