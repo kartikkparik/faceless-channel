@@ -1,8 +1,5 @@
 {
   "lessons": [
-    "AUTO ANIMATION: 'locker_open_zoom(big)' bot ne preset banaya aur test pass kiya",
-    "AUTO ANIMATION: 'cryptic_text_glitch(fact)' bot ne preset banaya aur test pass kiya",
-    "AUTO ANIMATION: 'airplane_route_trace(journey)' bot ne preset banaya aur test pass kiya",
     "AUTO ANIMATION: 'room_shift(big)' bot ne preset banaya aur test pass kiya",
     "AUTO ANIMATION: 'number_counter_animation(fact)' bot ne preset banaya aur test pass kiya",
     "AUTO ANIMATION: 'confetti_burst(end)' bot ne preset banaya aur test pass kiya",
@@ -59,7 +56,10 @@
     "DESIGN: Apply a warm sepia color grading to the music room scene to emphasize the cozy and welcoming atmosphere.",
     "Add a subtle vignette overlay during the runner chase to keep visual focus on the character and map animation.",
     "Insert a small on‑screen countdown timer (e.g., “02:15”) during the waiting scene to heighten tension for silent viewers.",
-    "DESIGN: Apply a warm sepia color grading to the locker and note-reading scenes to enhance emotional warmth and contrast against the floor."
+    "DESIGN: Apply a warm sepia color grading to the locker and note-reading scenes to enhance emotional warmth and contrast against the floor.",
+    "Increase text label size by 15 percent on the window-seat scene to improve legibility against the wooden background for silent viewers.",
+    "Add a warm sepia color grading to the locker scene to enhance emotional warmth and contrast against the floor.",
+    "DESIGN: Add a map_zoom_animation named hallway_to_locker_zoom tracing the runner's path from the hallway to the locker, synced with the narration at the trip moment."
   ],
   "design_queue": [
     {
@@ -113,6 +113,10 @@
     {
       "name": "folded_parchment_note",
       "how": "A small rectangular paper with a folded triangular top corner and fine handwritten script lines across the center."
+    },
+    {
+      "name": "heart_pulse",
+      "how": "Create a simple red heart shape with a small upward pulse line beside it to indicate a fast heartbeat."
     }
   ],
   "animation_queue": [
@@ -159,25 +163,29 @@
     {
       "name": "note_unfold_bloom",
       "how": "The note icon expands smoothly from center screen while tilting slightly upward as the handwriting lines fade in."
+    },
+    {
+      "name": "note_unfold_fade",
+      "how": "When the locker opens, the folded note smoothly unfolds and the handwritten text fades in, timed to the narration of the note being read."
     }
   ],
   "last_design_plan": {
     "design_fixes": [
-      "Apply a warm sepia color grading to the locker and note-reading scenes to enhance emotional warmth and contrast against the floor."
+      "Add a map_zoom_animation named hallway_to_locker_zoom tracing the runner's path from the hallway to the locker, synced with the narration at the trip moment."
     ],
     "new_icons": [
       {
-        "name": "folded_parchment_note",
-        "how": "A small rectangular paper with a folded triangular top corner and fine handwritten script lines across the center."
+        "name": "heart_pulse",
+        "how": "Create a simple red heart shape with a small upward pulse line beside it to indicate a fast heartbeat."
       }
     ],
     "new_animations": [
       {
-        "name": "note_unfold_bloom",
-        "how": "The note icon expands smoothly from center screen while tilting slightly upward as the handwriting lines fade in."
+        "name": "note_unfold_fade",
+        "how": "When the locker opens, the folded note smoothly unfolds and the handwritten text fades in, timed to the narration of the note being read."
       }
     ],
-    "topic": "Secret messages among shelves",
+    "topic": "A clumsy encounter turns sweet",
     "checked_at": "2026-12-27"
   },
   "built_animations": [
