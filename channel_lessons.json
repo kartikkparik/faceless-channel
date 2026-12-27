@@ -1,8 +1,5 @@
 {
   "lessons": [
-    "AUTO ANIMATION: 'room_shift(big)' bot ne preset banaya aur test pass kiya",
-    "AUTO ANIMATION: 'number_counter_animation(fact)' bot ne preset banaya aur test pass kiya",
-    "AUTO ANIMATION: 'confetti_burst(end)' bot ne preset banaya aur test pass kiya",
     "AUTO ANIMATION: 'milestone_highlight(year)' bot ne preset banaya aur test pass kiya",
     "AUTO ANIMATION: 'note_typing_reveal(quote)' bot ne preset banaya aur test pass kiya",
     "AUTO ANIMATION: 'shelf_wait_pulse(fact)' bot ne preset banaya aur test pass kiya",
@@ -59,7 +56,10 @@
     "DESIGN: Apply a warm sepia color grading to the locker and note-reading scenes to enhance emotional warmth and contrast against the floor.",
     "Increase text label size by 15 percent on the window-seat scene to improve legibility against the wooden background for silent viewers.",
     "Add a warm sepia color grading to the locker scene to enhance emotional warmth and contrast against the floor.",
-    "DESIGN: Add a map_zoom_animation named hallway_to_locker_zoom tracing the runner's path from the hallway to the locker, synced with the narration at the trip moment."
+    "DESIGN: Add a map_zoom_animation named hallway_to_locker_zoom tracing the runner's path from the hallway to the locker, synced with the narration at the trip moment.",
+    "Apply a soft paper_flutter_animation when the folded note slips from the locker to give physical weight and tactile realism.",
+    "Add a warm sepia color grading to the locker and note-reading scenes to enhance emotional warmth and contrast against the floor.",
+    "DESIGN: Add a soft sunrise color grading to the street run scene to emphasize hope and differentiate from previous warm sepia tones."
   ],
   "design_queue": [
     {
@@ -117,6 +117,10 @@
     {
       "name": "heart_pulse",
       "how": "Create a simple red heart shape with a small upward pulse line beside it to indicate a fast heartbeat."
+    },
+    {
+      "name": "window_seat_icon",
+      "how": "draw a simple rectangle window with a small bench silhouette and a tiny figure sitting, using minimal lines."
     }
   ],
   "animation_queue": [
@@ -171,22 +175,22 @@
   ],
   "last_design_plan": {
     "design_fixes": [
-      "Add a map_zoom_animation named hallway_to_locker_zoom tracing the runner's path from the hallway to the locker, synced with the narration at the trip moment."
+      "Add a soft sunrise color grading to the street run scene to emphasize hope and differentiate from previous warm sepia tones."
     ],
     "new_icons": [
       {
-        "name": "heart_pulse",
-        "how": "Create a simple red heart shape with a small upward pulse line beside it to indicate a fast heartbeat."
+        "name": "window_seat_icon",
+        "how": "draw a simple rectangle window with a small bench silhouette and a tiny figure sitting, using minimal lines."
       }
     ],
     "new_animations": [
       {
         "name": "note_unfold_fade",
-        "how": "When the locker opens, the folded note smoothly unfolds and the handwritten text fades in, timed to the narration of the note being read."
+        "how": "animate the folded note opening with a quick flip and fade-in of the text over 0.8 seconds as it lands on the floor."
       }
     ],
-    "topic": "A clumsy encounter turns sweet",
-    "checked_at": "2026-12-27"
+    "topic": "A hopeful goodbye",
+    "checked_at": "2026-12-28"
   },
   "built_animations": [
     "airplane_route_trace(journey)",
