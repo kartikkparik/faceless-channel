@@ -44,7 +44,7 @@
       }
     ],
     "story_id": "Locker Notes: A School Romance",
-    "part_number": 2,
+    "part_number": 3,
     "created_at": "2026-12-28T21:40:51.453926+00:00",
     "used_scene_sequences": [
       [
@@ -52,6 +52,13 @@
         "locker",
         "note",
         "textbook",
+        "laugh"
+      ],
+      [
+        "locker",
+        "note",
+        "class",
+        "library",
         "laugh"
       ]
     ]

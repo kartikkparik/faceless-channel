@@ -1,8 +1,5 @@
 {
   "lessons": [
-    "AUTO ANIMATION: 'walk_path_reveal(draw)' bot ne preset banaya aur test pass kiya",
-    "AUTO ANIMATION: 'street_run_pan(fact)' bot ne preset banaya aur test pass kiya",
-    "AUTO ANIMATION: 'quill_write(draw)' bot ne preset banaya aur test pass kiya",
     "AUTO ANIMATION: 'tape_peel_reveal(draw)' bot ne preset banaya aur test pass kiya",
     "AUTO ANIMATION: 'sticky_note_reveal(fact)' bot ne preset banaya aur test pass kiya",
     "AUTO ANIMATION: 'step_pulse_animation(fact)' bot ne preset banaya aur test pass kiya",
@@ -59,7 +56,10 @@
     "DESIGN: Add a soft sunrise color grading to the street run scene to emphasize hope and differentiate from previous warm sepia tones.",
     "Add a light ambient sound layer (birds chirping during jog, soft rustle in library) synced to each scene for richer audio without overpowering narration.",
     "Use a consistent visual motif: animate the same folded‑note icon traveling across a thin line between scenes to reinforce the note’s journey and aid silent viewers.",
-    "DESIGN: Incorporate a dynamic parchment-unfold layout for the note-reading scene to visually emphasize the handwritten message."
+    "DESIGN: Incorporate a dynamic parchment-unfold layout for the note-reading scene to visually emphasize the handwritten message.",
+    "Add a paper‑flutter animation and soft rustle SFX when the folded note drops from the locker to emphasize tactile feel.",
+    "Enlarge on‑screen text for the desk‑passed note and add a subtle glow animation so silent viewers can read the invitation clearly.",
+    "DESIGN: Increase text label size by 15 percent on the locker scene and desk note-reading scene to improve legibility against metallic and wooden backgrounds."
   ],
   "design_queue": [
     {
@@ -175,25 +175,29 @@
     {
       "name": "parchment_unfold_fade",
       "how": "the note icon scales up smoothly from the center while its top flap flips open upward to reveal bright glowing text inside"
+    },
+    {
+      "name": "parchment_unfold_animation",
+      "how": "The folded note icon smoothly expands outward from the center, revealing handwritten lines of text over 1.5 seconds."
     }
   ],
   "last_design_plan": {
     "design_fixes": [
-      "Incorporate a dynamic parchment-unfold layout for the note-reading scene to visually emphasize the handwritten message."
+      "Increase text label size by 15 percent on the locker scene and desk note-reading scene to improve legibility against metallic and wooden backgrounds."
     ],
     "new_icons": [
       {
         "name": "folded_note",
-        "how": "a small rectangular paper icon with a diagonal crease line across the center, styled in cream color with a tiny red heart seal"
+        "how": "Rectangular paper shape with a diagonal crease line across the center, styled in aged parchment color."
       }
     ],
     "new_animations": [
       {
-        "name": "parchment_unfold_fade",
-        "how": "the note icon scales up smoothly from the center while its top flap flips open upward to reveal bright glowing text inside"
+        "name": "parchment_unfold_animation",
+        "how": "The folded note icon smoothly expands outward from the center, revealing handwritten lines of text over 1.5 seconds."
       }
     ],
-    "topic": "A note sparks a new friendship.",
+    "topic": "Study sessions turn playful.",
     "checked_at": "2026-12-29"
   },
   "built_animations": [
