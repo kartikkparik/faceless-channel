@@ -185,6 +185,43 @@ def test_schedule_check_uses_today_ist_for_build_and_publish():
     assert schedule_clock.check_schedule_runs(build_runs, now=wednesday_watchdog)["ok"] is False
 
 
+def test_delayed_midnight_watchdog_checks_previous_ist_day():
+    # The 18:00 UTC (23:30 IST) watchdog can start late, after IST midnight.
+    # On 2026-12-28 00:08 IST it must still check 27 Dec, whose scheduled run
+    # had already completed at 23:40 IST.
+    now = datetime(2026, 12, 28, 0, 8, tzinfo=schedule_clock.IST)
+    runs = [{"event": "schedule", "created_at": "2026-12-27T23:40:51+05:30"}]
+    res = schedule_clock.check_schedule_runs(runs, now=now)
+    assert res["ok"] is True
+    assert res["expected_date_ist"] == "2026-12-27"
+    # A truly missed 27 Dec scheduled run still fails.
+    missed = schedule_clock.check_schedule_runs(
+        [{"event": "workflow_dispatch", "created_at": "2026-12-27T12:00:00Z"}],
+        now=now)
+    assert missed["ok"] is False
+    assert missed["expected_date_ist"] == "2026-12-27"
+    # After the next 17:00 IST slot, the check moves to the new day.
+    later = datetime(2026, 12, 28, 19, 30, tzinfo=schedule_clock.IST)
+    assert schedule_clock.check_schedule_runs(runs, now=later)["ok"] is False
+    today_runs = [{"event": "schedule", "created_at": "2026-12-28T17:02:00+05:30"}]
+    assert schedule_clock.check_schedule_runs(today_runs, now=later)["ok"] is True
+
+
+def test_delayed_midnight_watchdog_keeps_weekly_slot_day():
+    # Tuesday's 23:30 IST watchdog delayed to Wednesday 00:08 IST must still
+    # expect Tuesday's Long-form build, not a Wednesday build or publish.
+    now = datetime(2026, 12, 16, 0, 8, tzinfo=schedule_clock.IST)  # Wednesday
+    tuesday_runs = [{"event": "schedule", "created_at": "2026-12-15T17:05:00+05:30"}]
+    build_days = schedule_clock.workflow_weekdays("longform-build.yml")
+    publish_days = schedule_clock.workflow_weekdays("longform-publish.yml")
+    build = schedule_clock.check_schedule_runs(tuesday_runs, now=now,
+                                               weekdays=build_days)
+    assert build["ok"] is True
+    assert build["expected_date_ist"] == "2026-12-15"
+    assert not schedule_clock.check_schedule_runs(
+        tuesday_runs, now=now, weekdays=publish_days)["ok"]
+
+
 def test_long_quality_gate_docstring_states_fail_closed_default():
     import inspect
     doc = inspect.getdoc(long_video._assert_quality_gate) or ""

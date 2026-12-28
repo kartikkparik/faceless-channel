@@ -64,7 +64,8 @@ def main(argv: list[str] | None = None) -> int:
         print(f"::error title=Schedule watchdog::could not read workflow runs: {exc}")
         return 2
 
-    result = schedule_clock.check_schedule_runs(runs, now=now)
+    result = schedule_clock.check_schedule_runs(
+        runs, now=now, weekdays=schedule_clock.workflow_weekdays(args.workflow))
     print(json.dumps(result, indent=2, ensure_ascii=False))
     if args.summary:
         lines = [
