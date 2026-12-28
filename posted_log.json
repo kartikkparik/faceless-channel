@@ -303,5 +303,21 @@
     "scheduled_job_id": "shorts-2026-12-28",
     "target_date": "2026-12-28",
     "generation_id": "d7d4dd5bd1f9e306be8d52e7f130544460211d080ccb42cd4c195e4e3de70cb6"
+  },
+  {
+    "title": "Clumsy Fall Leads to a Sweet Note",
+    "slug": "clumsy-fall-leads-to-a-sweet-note-20261227-113859",
+    "posted": {
+      "youtube_status": "confirmed",
+      "youtube": "srmEFGx7wOM",
+      "youtube_url": "https://www.youtube.com/watch?v=srmEFGx7wOM",
+      "instagram_status": "confirmed",
+      "instagram": "18038875190913131"
+    },
+    "gave_up": [],
+    "uploaded_at": "2026-12-28 21:40:20",
+    "scheduled_job_id": "shorts-2026-12-29",
+    "target_date": "2026-12-29",
+    "generation_id": "c44c9ac59ae48c25446d808fdab055effabe70089a785c284c83bd4313f0f43a"
   }
 ]

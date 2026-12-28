@@ -1,8 +1,5 @@
 {
   "lessons": [
-    "AUTO ANIMATION: 'milestone_highlight(year)' bot ne preset banaya aur test pass kiya",
-    "AUTO ANIMATION: 'note_typing_reveal(quote)' bot ne preset banaya aur test pass kiya",
-    "AUTO ANIMATION: 'shelf_wait_pulse(fact)' bot ne preset banaya aur test pass kiya",
     "AUTO ANIMATION: 'walk_path_reveal(draw)' bot ne preset banaya aur test pass kiya",
     "AUTO ANIMATION: 'street_run_pan(fact)' bot ne preset banaya aur test pass kiya",
     "AUTO ANIMATION: 'quill_write(draw)' bot ne preset banaya aur test pass kiya",
@@ -59,7 +56,10 @@
     "DESIGN: Add a map_zoom_animation named hallway_to_locker_zoom tracing the runner's path from the hallway to the locker, synced with the narration at the trip moment.",
     "Apply a soft paper_flutter_animation when the folded note slips from the locker to give physical weight and tactile realism.",
     "Add a warm sepia color grading to the locker and note-reading scenes to enhance emotional warmth and contrast against the floor.",
-    "DESIGN: Add a soft sunrise color grading to the street run scene to emphasize hope and differentiate from previous warm sepia tones."
+    "DESIGN: Add a soft sunrise color grading to the street run scene to emphasize hope and differentiate from previous warm sepia tones.",
+    "Add a light ambient sound layer (birds chirping during jog, soft rustle in library) synced to each scene for richer audio without overpowering narration.",
+    "Use a consistent visual motif: animate the same folded‑note icon traveling across a thin line between scenes to reinforce the note’s journey and aid silent viewers.",
+    "DESIGN: Incorporate a dynamic parchment-unfold layout for the note-reading scene to visually emphasize the handwritten message."
   ],
   "design_queue": [
     {
@@ -171,26 +171,30 @@
     {
       "name": "note_unfold_fade",
       "how": "When the locker opens, the folded note smoothly unfolds and the handwritten text fades in, timed to the narration of the note being read."
+    },
+    {
+      "name": "parchment_unfold_fade",
+      "how": "the note icon scales up smoothly from the center while its top flap flips open upward to reveal bright glowing text inside"
     }
   ],
   "last_design_plan": {
     "design_fixes": [
-      "Add a soft sunrise color grading to the street run scene to emphasize hope and differentiate from previous warm sepia tones."
+      "Incorporate a dynamic parchment-unfold layout for the note-reading scene to visually emphasize the handwritten message."
     ],
     "new_icons": [
       {
-        "name": "window_seat_icon",
-        "how": "draw a simple rectangle window with a small bench silhouette and a tiny figure sitting, using minimal lines."
+        "name": "folded_note",
+        "how": "a small rectangular paper icon with a diagonal crease line across the center, styled in cream color with a tiny red heart seal"
       }
     ],
     "new_animations": [
       {
-        "name": "note_unfold_fade",
-        "how": "animate the folded note opening with a quick flip and fade-in of the text over 0.8 seconds as it lands on the floor."
+        "name": "parchment_unfold_fade",
+        "how": "the note icon scales up smoothly from the center while its top flap flips open upward to reveal bright glowing text inside"
       }
     ],
-    "topic": "A hopeful goodbye",
-    "checked_at": "2026-12-28"
+    "topic": "A note sparks a new friendship.",
+    "checked_at": "2026-12-29"
   },
   "built_animations": [
     "airplane_route_trace(journey)",
