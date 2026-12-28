@@ -21,8 +21,17 @@ SHORTS_CRON = "30 11 * * *"
 SHORTS_SLOT_IST = time(17, 0)
 SHORTS_SLOT_UTC = time(11, 30)
 LONG_WEEKDAY = 2  # Wednesday (Monday=0)
+LONG_BUILD_WEEKDAY = 1  # Tuesday (Monday=0)
+LONG_PUBLISH_WEEKDAY = 2  # Wednesday (Monday=0)
 LONG_BUILD_CRON = "30 11 * * 2"    # Tuesday 17:00 IST, ready before Wednesday
 LONG_PUBLISH_CRON = "30 11 * * 3"  # Wednesday 17:00 IST, publish only
+
+# Cron weekday sets per watched workflow. None = every day.
+WORKFLOW_WEEKDAYS = {
+    "daily-video.yml": None,
+    "longform-build.yml": frozenset({LONG_BUILD_WEEKDAY}),
+    "longform-publish.yml": frozenset({LONG_PUBLISH_WEEKDAY}),
+}
 
 
 def ensure_ist(now: datetime | None = None) -> datetime:
@@ -167,10 +176,38 @@ def write_run_record(path, ctx: dict, *, result: str = "started", extra: dict | 
     return state_io.atomic_write_json(path, record, backup=True)
 
 
-def check_schedule_runs(runs, now: datetime | None = None, workflow: str = "Daily video") -> dict:
-    """Check the GitHub runs list for a scheduled Daily video run today (IST)."""
+def workflow_weekdays(workflow: str) -> frozenset[int] | None:
+    """Expected cron weekdays for a watched workflow file name."""
+    return WORKFLOW_WEEKDAYS.get(Path(str(workflow or "")).name)
+
+
+def latest_due_date(now: datetime | None = None, *, weekdays=None,
+                    slot_time: time = SHORTS_SLOT_IST) -> date:
+    """IST date of the most recent scheduled slot that is already due.
+
+    A watchdog cron can start late (for example the 23:30 IST check starting
+    at 00:08 IST the next day). Use the slot that is due at ``now``, not the
+    execution date, so a delayed check still verifies the correct day.
+    """
     now_i = ensure_ist(now)
-    want = now_i.date().isoformat()
+    days = None if weekdays is None else {int(d) for d in weekdays}
+    for offset in range(0, 8):
+        day = now_i.date() - timedelta(days=offset)
+        if days is not None and day.weekday() not in days:
+            continue
+        slot = datetime(day.year, day.month, day.day,
+                        slot_time.hour, slot_time.minute, tzinfo=IST)
+        if now_i >= slot:
+            return day
+    raise ValueError("no due schedule slot in the last 7 days")
+
+
+def check_schedule_runs(runs, now: datetime | None = None,
+                        workflow: str = "Daily video", *, weekdays=None,
+                        slot_time: time = SHORTS_SLOT_IST) -> dict:
+    """Check the GitHub runs list for the latest due scheduled run (IST)."""
+    now_i = ensure_ist(now)
+    want = latest_due_date(now_i, weekdays=weekdays, slot_time=slot_time).isoformat()
     scheduled = []
     latest = None
     latest_dt = None
@@ -195,7 +232,7 @@ def check_schedule_runs(runs, now: datetime | None = None, workflow: str = "Dail
         "latest_run": latest,
         "message": (
             f"scheduled run found for {want} IST" if scheduled else
-            f"NO scheduled run for {want} IST (event=schedule). "
+            f"NO scheduled run for the latest due slot {want} IST (event=schedule). "
             "Manual runs do not prove the schedule works."
         ),
     }

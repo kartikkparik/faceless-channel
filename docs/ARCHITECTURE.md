@@ -340,7 +340,8 @@ Production reliability (Stages A-G):
   count as done.
 - `autopost/preflight.py` runs read-only checks before expensive generation.
   `autopost/quality_migration.py` scans/quarantines/revalidates legacy items.
-  `tools/schedule_health.py` fails when today's IST date has no scheduled run.
+  `tools/schedule_health.py` fails when the latest due IST schedule slot has no
+  scheduled run (a late watchdog run still checks the correct IST day).
 - Generation failures in quality evaluation now fail the build explicitly;
   missing video probes are critical failures. Long-form remains Wednesday-only,
   YouTube-only, 1920x1080, 120-300s, five chapters, Edge TTS English.
