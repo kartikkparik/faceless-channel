@@ -1,8 +1,5 @@
 {
   "lessons": [
-    "AUTO ANIMATION: 'tape_peel_reveal(draw)' bot ne preset banaya aur test pass kiya",
-    "AUTO ANIMATION: 'sticky_note_reveal(fact)' bot ne preset banaya aur test pass kiya",
-    "AUTO ANIMATION: 'step_pulse_animation(fact)' bot ne preset banaya aur test pass kiya",
     "AUTO ANIMATION: 'light_leak_transition(fact)' bot ne preset banaya aur test pass kiya",
     "AUTO ANIMATION: 'era_fade_transition(map)' bot ne preset banaya aur test pass kiya",
     "AUTO ANIMATION: 'flow_line_pulse(fact)' bot ne preset banaya aur test pass kiya",
@@ -59,7 +56,10 @@
     "DESIGN: Incorporate a dynamic parchment-unfold layout for the note-reading scene to visually emphasize the handwritten message.",
     "Add a paper‑flutter animation and soft rustle SFX when the folded note drops from the locker to emphasize tactile feel.",
     "Enlarge on‑screen text for the desk‑passed note and add a subtle glow animation so silent viewers can read the invitation clearly.",
-    "DESIGN: Increase text label size by 15 percent on the locker scene and desk note-reading scene to improve legibility against metallic and wooden backgrounds."
+    "DESIGN: Increase text label size by 15 percent on the locker scene and desk note-reading scene to improve legibility against metallic and wooden backgrounds.",
+    "Add a 2‑second timelapse animation of tally marks being drawn on the note, synced with a soft paper‑scratch SFX, to visually highlight the hidden tally reveal.",
+    "Add a concise on‑screen caption “Hidden tally” when the line appears, using 15% larger font and a subtle glow, to aid silent viewers.",
+    "DESIGN: Add a subtle glow and increase font size by 15% on the hidden tally line to make it stand out for silent viewers."
   ],
   "design_queue": [
     {
@@ -121,6 +121,10 @@
     {
       "name": "window_seat_icon",
       "how": "draw a simple rectangle window with a small bench silhouette and a tiny figure sitting, using minimal lines."
+    },
+    {
+      "name": "tally_mark_icon",
+      "how": "Draw a vertical line with short horizontal ticks grouped in fives, simple monochrome style."
     }
   ],
   "animation_queue": [
@@ -179,25 +183,29 @@
     {
       "name": "parchment_unfold_animation",
       "how": "The folded note icon smoothly expands outward from the center, revealing handwritten lines of text over 1.5 seconds."
+    },
+    {
+      "name": "tally_marks_timelapse",
+      "how": "Animate tally marks being drawn one by one over 2 seconds, syncing a soft paper‑scratch SFX to each tick."
     }
   ],
   "last_design_plan": {
     "design_fixes": [
-      "Increase text label size by 15 percent on the locker scene and desk note-reading scene to improve legibility against metallic and wooden backgrounds."
+      "Add a subtle glow and increase font size by 15% on the hidden tally line to make it stand out for silent viewers."
     ],
     "new_icons": [
       {
-        "name": "folded_note",
-        "how": "Rectangular paper shape with a diagonal crease line across the center, styled in aged parchment color."
+        "name": "tally_mark_icon",
+        "how": "Draw a vertical line with short horizontal ticks grouped in fives, simple monochrome style."
       }
     ],
     "new_animations": [
       {
-        "name": "parchment_unfold_animation",
-        "how": "The folded note icon smoothly expands outward from the center, revealing handwritten lines of text over 1.5 seconds."
+        "name": "tally_marks_timelapse",
+        "how": "Animate tally marks being drawn one by one over 2 seconds, syncing a soft paper‑scratch SFX to each tick."
       }
     ],
-    "topic": "Study sessions turn playful.",
+    "topic": "A hidden tally reveals feelings.",
     "checked_at": "2026-12-29"
   },
   "built_animations": [
