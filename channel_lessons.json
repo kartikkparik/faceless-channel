@@ -1,8 +1,5 @@
 {
   "lessons": [
-    "AUTO ANIMATION: 'flow_line_pulse(fact)' bot ne preset banaya aur test pass kiya",
-    "AUTO ANIMATION: 'flow_line_travel(journey)' bot ne preset banaya aur test pass kiya",
-    "AUTO ANIMATION: 'outage_wave(map)' bot ne preset banaya aur test pass kiya",
     "AUTO ANIMATION: 'route_payment_pulse(journey)' bot ne preset banaya aur test pass kiya",
     "AUTO ANIMATION: 'harbour_ripple_pulse(fact)' bot ne preset banaya aur test pass kiya",
     "AUTO ANIMATION: 'gulf_coast_route_trace(draw)' bot ne preset banaya aur test pass kiya",
@@ -59,7 +56,10 @@
     "Add a concise on‑screen caption “Hidden tally” when the line appears, using 15% larger font and a subtle glow, to aid silent viewers.",
     "DESIGN: Add a subtle glow and increase font size by 15% on the hidden tally line to make it stand out for silent viewers.",
     "VIEWS: Map‑based videos on current trade/flight routes get the highest views – prioritize them.",
-    "VIEWS: Avoid broad historical topics like internet origins; they attract minimal interest."
+    "VIEWS: Avoid broad historical topics like internet origins; they attract minimal interest.",
+    "Add a quick 0.5‑second ticking clock icon animation during the midnight call scene to signal urgency for silent viewers.",
+    "Use a smooth cross‑fade transition with a subtle vignette between the jog and locker scenes to maintain visual flow and keep focus.",
+    "DESIGN: Add a subtle motion blur overlay on the runner during the street jog to convey speed and energy, keeping the sepia tone unchanged."
   ],
   "design_queue": [
     {
@@ -125,6 +125,10 @@
     {
       "name": "tally_mark_icon",
       "how": "Draw a vertical line with short horizontal ticks grouped in fives, simple monochrome style."
+    },
+    {
+      "name": "midnight_phone",
+      "how": "Create a simple phone silhouette with a small crescent moon inside the screen area, using thin white lines on a dark background."
     }
   ],
   "animation_queue": [
@@ -187,26 +191,30 @@
     {
       "name": "tally_marks_timelapse",
       "how": "Animate tally marks being drawn one by one over 2 seconds, syncing a soft paper‑scratch SFX to each tick."
+    },
+    {
+      "name": "phone_ring_vibration",
+      "how": "Make the midnight_phone icon shake left‑right for 0.6 seconds synced with the midnight call audio cue."
     }
   ],
   "last_design_plan": {
     "design_fixes": [
-      "Add a subtle glow and increase font size by 15% on the hidden tally line to make it stand out for silent viewers."
+      "Add a subtle motion blur overlay on the runner during the street jog to convey speed and energy, keeping the sepia tone unchanged."
     ],
     "new_icons": [
       {
-        "name": "tally_mark_icon",
-        "how": "Draw a vertical line with short horizontal ticks grouped in fives, simple monochrome style."
+        "name": "midnight_phone",
+        "how": "Create a simple phone silhouette with a small crescent moon inside the screen area, using thin white lines on a dark background."
       }
     ],
     "new_animations": [
       {
-        "name": "tally_marks_timelapse",
-        "how": "Animate tally marks being drawn one by one over 2 seconds, syncing a soft paper‑scratch SFX to each tick."
+        "name": "phone_ring_vibration",
+        "how": "Make the midnight_phone icon shake left‑right for 0.6 seconds synced with the midnight call audio cue."
       }
     ],
-    "topic": "A hidden tally reveals feelings.",
-    "checked_at": "2026-12-29"
+    "topic": "Midnight confession over a phone.",
+    "checked_at": "2026-12-30"
   },
   "built_animations": [
     "airplane_route_trace(journey)",
