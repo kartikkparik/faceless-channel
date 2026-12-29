@@ -319,5 +319,19 @@
     "scheduled_job_id": "shorts-2026-12-29",
     "target_date": "2026-12-29",
     "generation_id": "c44c9ac59ae48c25446d808fdab055effabe70089a785c284c83bd4313f0f43a"
+  },
+  {
+    "title": "A Note That Turns a Walk into a Smile",
+    "slug": "a-note-that-turns-a-walk-into-a-smile-20261228-225453",
+    "posted": {
+      "youtube_status": "confirmed",
+      "youtube": "-7Mtwu1NVTs",
+      "youtube_url": "https://www.youtube.com/watch?v=-7Mtwu1NVTs"
+    },
+    "gave_up": [],
+    "uploaded_at": "2026-12-29 19:01:31",
+    "scheduled_job_id": "shorts-2026-12-30",
+    "target_date": "2026-12-30",
+    "generation_id": "0d699751926fe9f8e1ca20f7a1858a85961a633957260b598c40fcfe89f312e9"
   }
 ]

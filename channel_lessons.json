@@ -1,7 +1,5 @@
 {
   "lessons": [
-    "AUTO ANIMATION: 'light_leak_transition(fact)' bot ne preset banaya aur test pass kiya",
-    "AUTO ANIMATION: 'era_fade_transition(map)' bot ne preset banaya aur test pass kiya",
     "AUTO ANIMATION: 'flow_line_pulse(fact)' bot ne preset banaya aur test pass kiya",
     "AUTO ANIMATION: 'flow_line_travel(journey)' bot ne preset banaya aur test pass kiya",
     "AUTO ANIMATION: 'outage_wave(map)' bot ne preset banaya aur test pass kiya",
@@ -59,7 +57,9 @@
     "DESIGN: Increase text label size by 15 percent on the locker scene and desk note-reading scene to improve legibility against metallic and wooden backgrounds.",
     "Add a 2‑second timelapse animation of tally marks being drawn on the note, synced with a soft paper‑scratch SFX, to visually highlight the hidden tally reveal.",
     "Add a concise on‑screen caption “Hidden tally” when the line appears, using 15% larger font and a subtle glow, to aid silent viewers.",
-    "DESIGN: Add a subtle glow and increase font size by 15% on the hidden tally line to make it stand out for silent viewers."
+    "DESIGN: Add a subtle glow and increase font size by 15% on the hidden tally line to make it stand out for silent viewers.",
+    "VIEWS: Map‑based videos on current trade/flight routes get the highest views – prioritize them.",
+    "VIEWS: Avoid broad historical topics like internet origins; they attract minimal interest."
   ],
   "design_queue": [
     {
@@ -286,18 +286,59 @@
     "vintage_cargo_ship"
   ],
   "analyzed_ids": [
-    "aZnPXjls-ZE"
+    "aZnPXjls-ZE",
+    "ITXZ3sHZ8W0",
+    "oXelb8J8daY",
+    "CwS6jSJa7po",
+    "ARC7QcCqubI",
+    "uK7kB_Yxlro"
   ],
-  "last_analyzed_day": "2026-12-23",
+  "last_analyzed_day": "2026-12-30",
   "views_snapshot": [
     {
-      "title": "Lost Port of India Sank Beneath Waves",
-      "published": "2026-12-13",
-      "youtube_views": 4,
+      "title": "How the internet reached India: the full story",
+      "published": "2026-12-14",
+      "youtube_views": 5,
       "youtube_likes": 0,
       "instagram_views": null,
       "instagram_likes": null,
-      "total_views": 4
+      "total_views": 5
+    },
+    {
+      "title": "Air India Crash Route & Investigation Map",
+      "published": "2026-12-15",
+      "youtube_views": 20,
+      "youtube_likes": 1,
+      "instagram_views": null,
+      "instagram_likes": null,
+      "total_views": 20
+    },
+    {
+      "title": "India US Trade Routes 2026",
+      "published": "2026-12-16",
+      "youtube_views": 43,
+      "youtube_likes": 1,
+      "instagram_views": null,
+      "instagram_likes": null,
+      "total_views": 43
+    },
+    {
+      "title": "India’s New Export Routes Across States",
+      "published": "2026-12-16",
+      "youtube_views": 3,
+      "youtube_likes": 0,
+      "instagram_views": null,
+      "instagram_likes": null,
+      "total_views": 3
+    },
+    {
+      "title": "First Secret Note in the Locker",
+      "published": "2026-12-17",
+      "youtube_views": 8,
+      "youtube_likes": 0,
+      "instagram_views": 51,
+      "instagram_likes": 0,
+      "total_views": 59
     }
   ]
 }
