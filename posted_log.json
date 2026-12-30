@@ -336,5 +336,21 @@
     "scheduled_job_id": "shorts-2026-12-30",
     "target_date": "2026-12-30",
     "generation_id": "0d699751926fe9f8e1ca20f7a1858a85961a633957260b598c40fcfe89f312e9"
+  },
+  {
+    "title": "Music Room Melodies",
+    "slug": "music-room-melodies-20261228-235822",
+    "posted": {
+      "youtube_status": "confirmed",
+      "youtube": "fhPBc9s7asQ",
+      "youtube_url": "https://www.youtube.com/watch?v=fhPBc9s7asQ",
+      "instagram_status": "confirmed",
+      "instagram": "17924592078493009"
+    },
+    "gave_up": [],
+    "uploaded_at": "2026-12-30 18:40:37",
+    "scheduled_job_id": "shorts-2026-12-31",
+    "target_date": "2026-12-31",
+    "generation_id": "1f3ddc94f47f377259ecffa08cb3c5e666fdefd5c21a4a1b1a6a788ce085836a"
   }
 ]
