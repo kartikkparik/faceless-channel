@@ -1,11 +1,5 @@
 {
   "lessons": [
-    "AUTO ANIMATION: 'price_drop_scale(big)' bot ne preset banaya aur test pass kiya",
-    "Add a named map zoom showing the locker’s location to the street and the window seat, syncing the route animation with the audio for clearer context.",
-    "Use distinct animation presets for each scene (e.g., walk_path_reveal for the rush, guitar_strum_pulse for the window) to avoid visual repetition and keep motion smooth.",
-    "DESIGN: Increase text label size by 15 percent on the window seat scene to ensure better readability against the wooden background.",
-    "Add a named map‑zoom that traces the route from the locker to the music‑room window, syncing the street_run_pan animation with the narration for clear context.",
-    "Swap walk_path_reveal for a subtle window_glow_pulse in the music‑room and boost the text label size 15% for better readability on the wooden background.",
     "DESIGN: Increase text label size by 15 percent on the music room window scene to improve legibility against the wooden background.",
     "VIEWS: The sensational 'lost port' title got only 4 views; prioritize proven trending topics like mysteries or historical facts with strong hooks.",
     "VIEWS: Add eye‑catching thumbnails and captions; low engagement suggests poor visual appeal and lack of subtitles for silent viewing.",
@@ -59,7 +53,13 @@
     "DESIGN: Add a subtle motion blur overlay on the runner during the street jog to convey speed and energy, keeping the sepia tone unchanged.",
     "Add a soft, rising melodic cue (e.g., gentle harp) that peaks at the golden farewell hug to amplify emotional resonance for viewers.",
     "Apply a subtle golden lens‑flare overlay during the sunset hug scene to reinforce the 'golden farewell' theme and make the moment visually stand out.",
-    "DESIGN: Add a brief slow‑motion zoom on the golden hug to highlight emotion"
+    "DESIGN: Add a brief slow‑motion zoom on the golden hug to highlight emotion",
+    "Add a quick 1‑second hook title card with the question “Will he catch her?” before the jog scene to grab attention in the first 3 seconds.",
+    "Use a subtle background heartbeat sound that rises when the note is revealed, giving silent viewers an emotional cue without overpowering narration.",
+    "DESIGN: Add a subtle parallax scroll on the school path background during the jog to convey forward momentum without extra map.",
+    "Add a soft ticking SFX synced with the clock while he waits, to cue urgency for silent viewers.",
+    "Overlay a brief on‑screen caption showing the note’s first line with a subtle glow, so viewers can read the message without narration.",
+    "DESIGN: Enlarge on-screen text for the arrival caption by 15% and add a subtle glow pulse for legibility."
   ],
   "design_queue": [
     {
@@ -133,6 +133,10 @@
     {
       "name": "golden_sunburst",
       "how": "Create a radial burst of thin gold lines expanding from the center, 8‑10 rays, fading outward"
+    },
+    {
+      "name": "school_path_sign",
+      "how": "Simple rectangular signpost with a curved arrow pointing forward, labeled 'School Path' in clean sans-serif, flat color with slight drop shadow."
     }
   ],
   "animation_queue": [
@@ -203,26 +207,29 @@
     {
       "name": "hug_glow_pulse",
       "how": "When the characters embrace, emit a soft golden pulse that expands and fades over 1 s, synced to the rising melodic cue"
+    },
+    {
+      "name": "note_reveal_highlight",
+      "how": "When the textbook opens, a soft golden glow expands from the taped note outward, pausing 0.8s before fading, synced to narration."
+    },
+    {
+      "name": "note_travel_line_animation",
+      "how": "A thin dotted line appears between scenes and the folded_note_icon slides along it synced with scene cuts"
     }
   ],
   "last_design_plan": {
     "design_fixes": [
-      "Add a brief slow‑motion zoom on the golden hug to highlight emotion"
+      "Enlarge on-screen text for the arrival caption by 15% and add a subtle glow pulse for legibility."
     ],
-    "new_icons": [
-      {
-        "name": "golden_sunburst",
-        "how": "Create a radial burst of thin gold lines expanding from the center, 8‑10 rays, fading outward"
-      }
-    ],
+    "new_icons": [],
     "new_animations": [
       {
-        "name": "hug_glow_pulse",
-        "how": "When the characters embrace, emit a soft golden pulse that expands and fades over 1 s, synced to the rising melodic cue"
+        "name": "note_travel_line_animation",
+        "how": "A thin dotted line appears between scenes and the folded_note_icon slides along it synced with scene cuts"
       }
     ],
-    "topic": "A golden farewell hug.",
-    "checked_at": "2026-12-31"
+    "topic": "Secret notes create a bond",
+    "checked_at": "2027-01-01"
   },
   "built_animations": [
     "airplane_route_trace(journey)",

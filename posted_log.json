@@ -352,5 +352,19 @@
     "scheduled_job_id": "shorts-2026-12-31",
     "target_date": "2026-12-31",
     "generation_id": "1f3ddc94f47f377259ecffa08cb3c5e666fdefd5c21a4a1b1a6a788ce085836a"
+  },
+  {
+    "title": "Shy Note Turns a Walk Into a Smile",
+    "slug": "shy-note-turns-a-walk-into-a-smile-20261231-185723",
+    "posted": {
+      "youtube_status": "confirmed",
+      "youtube": "9lrDF3DNuUk",
+      "youtube_url": "https://www.youtube.com/watch?v=9lrDF3DNuUk"
+    },
+    "gave_up": [],
+    "uploaded_at": "2026-12-31 19:01:21",
+    "scheduled_job_id": "shorts-2027-01-01",
+    "target_date": "2027-01-01",
+    "generation_id": "642815b0257be3221a79dc4dfbe322ca6164d18e63f914c5ab2f12193fd7d0b2"
   }
 ]

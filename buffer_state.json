@@ -1,9 +1,11 @@
 {
   "last_learn_day": "2026-12-26",
-  "last_upload_day": "2026-12-31",
-  "last_upload_slug": "music-room-melodies-20261228-235822",
-  "fail_day": "",
-  "fail_platforms": [],
+  "last_upload_day": "2027-01-01",
+  "last_upload_slug": "shy-note-turns-a-walk-into-a-smile-20261231-185723",
+  "fail_day": "2027-01-01",
+  "fail_platforms": [
+    "instagram"
+  ],
   "retry_day": "2026-12-30",
   "retry_attempts": 0
 }
