@@ -1,8 +1,5 @@
 {
   "lessons": [
-    "Add a sunrise light‑leak transition when the note is read, synced with the narration, to highlight the emotional cue and create visual impact.",
-    "Add subtitles for the note and hug dialogue and design a thumbnail showing the golden window scene, increasing click‑through for silent viewers.",
-    "DESIGN: Add a named map_zoom tracing the route from the locker to the music‑room window, synced with street_run_pan for clear context.",
     "DESIGN: Increase text label size by 15 % on the music‑room window scene to improve legibility against the wooden background.",
     "Include a named map_zoom that traces the route from the locker to the music‑room window and sync it with the street_run_pan audio for clear spatial context.",
     "Boost the window‑seat text label by 15% and add subtitles for the note; replace walk_path_reveal with a subtle window_glow_pulse to improve readability and visual variety.",
@@ -59,7 +56,10 @@
     "DESIGN: Enlarge on-screen text for the arrival caption by 15% and add a subtle glow pulse for legibility.",
     "Insert a 0.5‑second hook card asking “What secret does the textbook hold?” before the locker scene to capture attention in the first 3 seconds.",
     "Apply a subtle gold lens‑flare overlay on the highlighted textbook page when the note appears, drawing viewers’ eyes to the confession.",
-    "DESIGN: Add a hallway_to_library_zoom map animation that traces the path from the locker to the library, synced with the narration when he arrives at the clock."
+    "DESIGN: Add a hallway_to_library_zoom map animation that traces the path from the locker to the library, synced with the narration when he arrives at the clock.",
+    "Introduce a cool‑blue overlay during the library waiting scene and transition to warm sepia at the reunion, signaling mood shift and guiding silent viewers.",
+    "Add a subtle pulse animation to the on‑screen note text (scale up 1.05 then back) when the hidden tally appears, giving visual emphasis for viewers without sound.",
+    "DESIGN: Enlarge hallway laugh caption by 15% and add a subtle glow pulse for silent‑viewer readability."
   ],
   "design_queue": [
     {
@@ -141,6 +141,10 @@
     {
       "name": "taped_note",
       "how": "Draw a rectangular paper with two small tape strips at the top corners and a slight upward curl on the edges."
+    },
+    {
+      "name": "window_sill",
+      "how": "Simple rectangular sill with a thin frame, a small potted plant on left, and a silhouette of a girl leaning outward."
     }
   ],
   "animation_queue": [
@@ -223,25 +227,29 @@
     {
       "name": "page_glow",
       "how": "Create a 1‑second gold lens‑flare pulse on the highlighted textbook page as the taped note appears, fading out with a soft rustle SFX."
+    },
+    {
+      "name": "door_swing_reveal",
+      "how": "Door rotates 90° inward over 0.6 s, revealing the room while a soft light sweeps across the floor."
     }
   ],
   "last_design_plan": {
     "design_fixes": [
-      "Add a hallway_to_library_zoom map animation that traces the path from the locker to the library, synced with the narration when he arrives at the clock."
+      "Enlarge hallway laugh caption by 15% and add a subtle glow pulse for silent‑viewer readability."
     ],
     "new_icons": [
       {
-        "name": "taped_note",
-        "how": "Draw a rectangular paper with two small tape strips at the top corners and a slight upward curl on the edges."
+        "name": "window_sill",
+        "how": "Simple rectangular sill with a thin frame, a small potted plant on left, and a silhouette of a girl leaning outward."
       }
     ],
     "new_animations": [
       {
-        "name": "page_glow",
-        "how": "Create a 1‑second gold lens‑flare pulse on the highlighted textbook page as the taped note appears, fading out with a soft rustle SFX."
+        "name": "door_swing_reveal",
+        "how": "Door rotates 90° inward over 0.6 s, revealing the room while a soft light sweeps across the floor."
       }
     ],
-    "topic": "A confession hidden in a textbook",
+    "topic": "Counting moments together",
     "checked_at": "2027-01-01"
   },
   "built_animations": [

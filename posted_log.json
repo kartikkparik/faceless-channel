@@ -359,7 +359,10 @@
     "posted": {
       "youtube_status": "confirmed",
       "youtube": "9lrDF3DNuUk",
-      "youtube_url": "https://www.youtube.com/watch?v=9lrDF3DNuUk"
+      "youtube_url": "https://www.youtube.com/watch?v=9lrDF3DNuUk",
+      "instagram_status": "confirmed",
+      "instagram_fails": 2,
+      "instagram": "18112638311366528"
     },
     "gave_up": [],
     "uploaded_at": "2026-12-31 19:01:21",
