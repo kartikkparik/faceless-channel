@@ -1,8 +1,5 @@
 {
   "lessons": [
-    "DESIGN: Increase text label size by 15 percent on the music room window scene to improve legibility against the wooden background.",
-    "VIEWS: The sensational 'lost port' title got only 4 views; prioritize proven trending topics like mysteries or historical facts with strong hooks.",
-    "VIEWS: Add eye‑catching thumbnails and captions; low engagement suggests poor visual appeal and lack of subtitles for silent viewing.",
     "Add a sunrise light‑leak transition when the note is read, synced with the narration, to highlight the emotional cue and create visual impact.",
     "Add subtitles for the note and hug dialogue and design a thumbnail showing the golden window scene, increasing click‑through for silent viewers.",
     "DESIGN: Add a named map_zoom tracing the route from the locker to the music‑room window, synced with street_run_pan for clear context.",
@@ -59,7 +56,10 @@
     "DESIGN: Add a subtle parallax scroll on the school path background during the jog to convey forward momentum without extra map.",
     "Add a soft ticking SFX synced with the clock while he waits, to cue urgency for silent viewers.",
     "Overlay a brief on‑screen caption showing the note’s first line with a subtle glow, so viewers can read the message without narration.",
-    "DESIGN: Enlarge on-screen text for the arrival caption by 15% and add a subtle glow pulse for legibility."
+    "DESIGN: Enlarge on-screen text for the arrival caption by 15% and add a subtle glow pulse for legibility.",
+    "Insert a 0.5‑second hook card asking “What secret does the textbook hold?” before the locker scene to capture attention in the first 3 seconds.",
+    "Apply a subtle gold lens‑flare overlay on the highlighted textbook page when the note appears, drawing viewers’ eyes to the confession.",
+    "DESIGN: Add a hallway_to_library_zoom map animation that traces the path from the locker to the library, synced with the narration when he arrives at the clock."
   ],
   "design_queue": [
     {
@@ -137,6 +137,10 @@
     {
       "name": "school_path_sign",
       "how": "Simple rectangular signpost with a curved arrow pointing forward, labeled 'School Path' in clean sans-serif, flat color with slight drop shadow."
+    },
+    {
+      "name": "taped_note",
+      "how": "Draw a rectangular paper with two small tape strips at the top corners and a slight upward curl on the edges."
     }
   ],
   "animation_queue": [
@@ -215,20 +219,29 @@
     {
       "name": "note_travel_line_animation",
       "how": "A thin dotted line appears between scenes and the folded_note_icon slides along it synced with scene cuts"
+    },
+    {
+      "name": "page_glow",
+      "how": "Create a 1‑second gold lens‑flare pulse on the highlighted textbook page as the taped note appears, fading out with a soft rustle SFX."
     }
   ],
   "last_design_plan": {
     "design_fixes": [
-      "Enlarge on-screen text for the arrival caption by 15% and add a subtle glow pulse for legibility."
+      "Add a hallway_to_library_zoom map animation that traces the path from the locker to the library, synced with the narration when he arrives at the clock."
     ],
-    "new_icons": [],
-    "new_animations": [
+    "new_icons": [
       {
-        "name": "note_travel_line_animation",
-        "how": "A thin dotted line appears between scenes and the folded_note_icon slides along it synced with scene cuts"
+        "name": "taped_note",
+        "how": "Draw a rectangular paper with two small tape strips at the top corners and a slight upward curl on the edges."
       }
     ],
-    "topic": "Secret notes create a bond",
+    "new_animations": [
+      {
+        "name": "page_glow",
+        "how": "Create a 1‑second gold lens‑flare pulse on the highlighted textbook page as the taped note appears, fading out with a soft rustle SFX."
+      }
+    ],
+    "topic": "A confession hidden in a textbook",
     "checked_at": "2027-01-01"
   },
   "built_animations": [

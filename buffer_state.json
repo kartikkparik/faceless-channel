@@ -6,6 +6,6 @@
   "fail_platforms": [
     "instagram"
   ],
-  "retry_day": "2026-12-30",
-  "retry_attempts": 0
+  "retry_day": "2027-01-01",
+  "retry_attempts": 1
 }
