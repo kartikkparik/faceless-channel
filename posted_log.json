@@ -369,5 +369,21 @@
     "scheduled_job_id": "shorts-2027-01-01",
     "target_date": "2027-01-01",
     "generation_id": "642815b0257be3221a79dc4dfbe322ca6164d18e63f914c5ab2f12193fd7d0b2"
+  },
+  {
+    "title": "A Secret Note That Brought Us Together",
+    "slug": "a-secret-note-that-brought-us-together-20261231-192218",
+    "posted": {
+      "youtube_status": "confirmed",
+      "youtube": "i3U21KeKWwQ",
+      "youtube_url": "https://www.youtube.com/watch?v=i3U21KeKWwQ",
+      "instagram_status": "confirmed",
+      "instagram": "18125941615974847"
+    },
+    "gave_up": [],
+    "uploaded_at": "2027-01-01 19:00:24",
+    "scheduled_job_id": "shorts-2027-01-02",
+    "target_date": "2027-01-02",
+    "generation_id": "6b4703011cc1226cda849340e3ae6289987e1fad9e3f610e96dc426693ca2e90"
   }
 ]

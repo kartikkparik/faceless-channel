@@ -1,8 +1,5 @@
 {
   "lessons": [
-    "DESIGN: Increase text label size by 15 % on the music‑room window scene to improve legibility against the wooden background.",
-    "Include a named map_zoom that traces the route from the locker to the music‑room window and sync it with the street_run_pan audio for clear spatial context.",
-    "Boost the window‑seat text label by 15% and add subtitles for the note; replace walk_path_reveal with a subtle window_glow_pulse to improve readability and visual variety.",
     "DESIGN: Add a subtle paper_flutter_animation when the folded note drops from the locker to give physical weight.",
     "Introduce a unique animation preset for the library book exchange (e.g., book_swap_fade) instead of reusing walk_path_reveal, to add visual variety.",
     "Add a synchronized map‑zoom that traces the locker‑to‑library path, aligning the zoom speed with the narration for clearer context.",
@@ -59,7 +56,10 @@
     "DESIGN: Add a hallway_to_library_zoom map animation that traces the path from the locker to the library, synced with the narration when he arrives at the clock.",
     "Introduce a cool‑blue overlay during the library waiting scene and transition to warm sepia at the reunion, signaling mood shift and guiding silent viewers.",
     "Add a subtle pulse animation to the on‑screen note text (scale up 1.05 then back) when the hidden tally appears, giving visual emphasis for viewers without sound.",
-    "DESIGN: Enlarge hallway laugh caption by 15% and add a subtle glow pulse for silent‑viewer readability."
+    "DESIGN: Enlarge hallway laugh caption by 15% and add a subtle glow pulse for silent‑viewer readability.",
+    "Include a minimalist on-screen countdown timer (e.g., 4:00 → 3:45) during the library waiting scene to visually convey urgency for silent viewers.",
+    "Animate a thin, curved arrow that follows the folded‑note icon from the locker to the library, reinforcing the note’s journey for silent viewers.",
+    "DESIGN: Add a curved, thin arrow that trails the folded_note icon across scenes, highlighting its path from locker to library to jog."
   ],
   "design_queue": [
     {
@@ -231,26 +231,25 @@
     {
       "name": "door_swing_reveal",
       "how": "Door rotates 90° inward over 0.6 s, revealing the room while a soft light sweeps across the floor."
+    },
+    {
+      "name": "note_journey_arrow",
+      "how": "Arrow draws from the note icon at locker, follows a smooth curve to the library, then continues to the jog scene, appearing within 0.5 s of each transition."
     }
   ],
   "last_design_plan": {
     "design_fixes": [
-      "Enlarge hallway laugh caption by 15% and add a subtle glow pulse for silent‑viewer readability."
+      "Add a curved, thin arrow that trails the folded_note icon across scenes, highlighting its path from locker to library to jog."
     ],
-    "new_icons": [
-      {
-        "name": "window_sill",
-        "how": "Simple rectangular sill with a thin frame, a small potted plant on left, and a silhouette of a girl leaning outward."
-      }
-    ],
+    "new_icons": [],
     "new_animations": [
       {
-        "name": "door_swing_reveal",
-        "how": "Door rotates 90° inward over 0.6 s, revealing the room while a soft light sweeps across the floor."
+        "name": "note_journey_arrow",
+        "how": "Arrow draws from the note icon at locker, follows a smooth curve to the library, then continues to the jog scene, appearing within 0.5 s of each transition."
       }
     ],
-    "topic": "Counting moments together",
-    "checked_at": "2027-01-01"
+    "topic": "A heartfelt goodbye",
+    "checked_at": "2027-01-02"
   },
   "built_animations": [
     "airplane_route_trace(journey)",
