@@ -1,7 +1,61 @@
 {
   "current": null,
   "used": [],
-  "current_story": null,
+  "current_story": {
+    "title": "Silent Pages, Loud Hearts",
+    "concept": "A shy boy and an artistic girl at a boarding school discover each other through hidden notes in lockers and books, counting days, texting under city lights, and finally embracing their feelings at the school’s golden balcony.",
+    "theme": "romance",
+    "characters": [
+      "boy",
+      "girl"
+    ],
+    "mode": "romance",
+    "parts_total": 5,
+    "parts": [
+      {
+        "part": 1,
+        "title": "Locker Whisper",
+        "summary": "locker → note → textbook → class: The boy opens a locker, finds a folded note behind a textbook, reads the girl's shy hello, and slips it into his pocket before the class bell rings.",
+        "topic": "First hidden note"
+      },
+      {
+        "part": 2,
+        "title": "Library Hideaway",
+        "summary": "library → book → note → laugh: The girl places a new note inside a library book she knows the boy will borrow, watches from a nearby table as he discovers it, and they share a nervous laugh over the secret.",
+        "topic": "Secret note in a book"
+      },
+      {
+        "part": 3,
+        "title": "Midnight Tally",
+        "summary": "room → tally → twist → note: In his dorm room, the boy draws tally marks for each day until they can meet; a twist arrives when the girl leaves a second note promising a sunset meeting.",
+        "topic": "Counting days"
+      },
+      {
+        "part": 4,
+        "title": "Streetlight Texts",
+        "summary": "street → hana_phone → hana_typing → laugh: Under city street lamps, both pull out phones; the girl types a quick message, the boy replies with a smile, and they laugh as the night deepens.",
+        "topic": "Phone chat under lights"
+      },
+      {
+        "part": 5,
+        "title": "Golden Sill Embrace",
+        "summary": "hana_golden → hana_crowd → hana_sill → hana_hug → hana_end: At the school’s golden balcony sill, the girl arrives through the crowd, they hug, and the story ends with a warm golden glow.",
+        "topic": "Final embrace"
+      }
+    ],
+    "story_id": "Silent Pages, Loud Hearts",
+    "part_number": 2,
+    "created_at": "2027-01-02T18:43:10.972392+00:00",
+    "used_scene_sequences": [
+      [
+        "class",
+        "locker",
+        "library",
+        "laugh",
+        "street"
+      ]
+    ]
+  },
   "used_concepts": [
     {
       "story_id": "Whispers Between the Lockers",
@@ -135,6 +189,25 @@
         "girl"
       ],
       "used_at": "2026-12-31T18:57:15.387050+00:00"
+    },
+    {
+      "story_id": "Silent Pages, Loud Hearts",
+      "concept": "A shy boy and an artistic girl at a boarding school discover each other through hidden notes in lockers and books, counting days, texting under city lights, and finally embracing their feelings at the school’s golden balcony.",
+      "title": "Silent Pages, Loud Hearts",
+      "topic": "A shy boy and an artistic girl at a boarding school discover each other through hidden notes in lockers and books, counting days, texting under city lights, and finally embracing their feelings at the school’s golden balcony.",
+      "topics": [
+        "First hidden note",
+        "Secret note in a book",
+        "Counting days",
+        "Phone chat under lights",
+        "Final embrace"
+      ],
+      "theme": "romance",
+      "characters": [
+        "boy",
+        "girl"
+      ],
+      "used_at": "2027-01-02T18:43:10.972392+00:00"
     }
   ]
 }

@@ -385,5 +385,21 @@
     "scheduled_job_id": "shorts-2027-01-02",
     "target_date": "2027-01-02",
     "generation_id": "6b4703011cc1226cda849340e3ae6289987e1fad9e3f610e96dc426693ca2e90"
+  },
+  {
+    "title": "A Secret Note on the Library Shelf",
+    "slug": "a-secret-note-on-the-library-shelf-20261231-202845",
+    "posted": {
+      "youtube_status": "confirmed",
+      "youtube": "azrwKeINhvg",
+      "youtube_url": "https://www.youtube.com/watch?v=azrwKeINhvg",
+      "instagram_status": "confirmed",
+      "instagram": "18116610755313343"
+    },
+    "gave_up": [],
+    "uploaded_at": "2027-01-02 18:42:38",
+    "scheduled_job_id": "shorts-2027-01-03",
+    "target_date": "2027-01-03",
+    "generation_id": "efa6dc2ac345d81458118fdbc41aa872ee8953db4bbc0063350fff51a7356e2b"
   }
 ]

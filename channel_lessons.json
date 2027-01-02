@@ -1,8 +1,5 @@
 {
   "lessons": [
-    "DESIGN: Add a subtle paper_flutter_animation when the folded note drops from the locker to give physical weight.",
-    "Introduce a unique animation preset for the library book exchange (e.g., book_swap_fade) instead of reusing walk_path_reveal, to add visual variety.",
-    "Add a synchronized map‑zoom that traces the locker‑to‑library path, aligning the zoom speed with the narration for clearer context.",
     "DESIGN: Increase text label size by 15% on the library exchange scene to improve readability against the bookshelf background.",
     "Add subtitles for the note and the final laugh, and design a thumbnail that shows the note turning into a bond; this drives silent‑view clicks.",
     "Introduce a unique animation for the library exchange (book_swap_fade) and add a named map‑zoom tracing locker‑to‑library synced with narration.",
@@ -59,7 +56,10 @@
     "DESIGN: Enlarge hallway laugh caption by 15% and add a subtle glow pulse for silent‑viewer readability.",
     "Include a minimalist on-screen countdown timer (e.g., 4:00 → 3:45) during the library waiting scene to visually convey urgency for silent viewers.",
     "Animate a thin, curved arrow that follows the folded‑note icon from the locker to the library, reinforcing the note’s journey for silent viewers.",
-    "DESIGN: Add a curved, thin arrow that trails the folded_note icon across scenes, highlighting its path from locker to library to jog."
+    "DESIGN: Add a curved, thin arrow that trails the folded_note icon across scenes, highlighting its path from locker to library to jog.",
+    "Add a faint ambient hallway ambience (soft locker clicks and distant murmurs) during locker and hallway scenes to deepen immersion without drowning narration.",
+    "Use a subtle color cue—blue tint for him, pink tint for her—throughout scenes so silent viewers can instantly identify each character.",
+    "DESIGN: Add a small semi‑transparent map overlay in the top‑right corner that traces the route from the locker to the library with an animated line synced to the narration"
   ],
   "design_queue": [
     {
@@ -235,21 +235,30 @@
     {
       "name": "note_journey_arrow",
       "how": "Arrow draws from the note icon at locker, follows a smooth curve to the library, then continues to the jog scene, appearing within 0.5 s of each transition."
+    },
+    {
+      "name": "note_slide_in",
+      "how": "Make the folded note slide upward from the floor, rotate 5° clockwise, and settle in the center over 0.8 seconds"
     }
   ],
   "last_design_plan": {
     "design_fixes": [
-      "Add a curved, thin arrow that trails the folded_note icon across scenes, highlighting its path from locker to library to jog."
+      "Add a small semi‑transparent map overlay in the top‑right corner that traces the route from the locker to the library with an animated line synced to the narration"
     ],
-    "new_icons": [],
-    "new_animations": [
+    "new_icons": [
       {
-        "name": "note_journey_arrow",
-        "how": "Arrow draws from the note icon at locker, follows a smooth curve to the library, then continues to the jog scene, appearing within 0.5 s of each transition."
+        "name": "folded_note",
+        "how": "Draw a rectangular paper with a visible top‑right corner fold and a subtle crease line to indicate it’s folded"
       }
     ],
-    "topic": "A heartfelt goodbye",
-    "checked_at": "2027-01-02"
+    "new_animations": [
+      {
+        "name": "note_slide_in",
+        "how": "Make the folded note slide upward from the floor, rotate 5° clockwise, and settle in the center over 0.8 seconds"
+      }
+    ],
+    "topic": "First hidden note",
+    "checked_at": "2027-01-03"
   },
   "built_animations": [
     "airplane_route_trace(journey)",
